@@ -88,24 +88,6 @@ Works seamlessly across:
 
 ---
 
-### 🧹 Next Steps (for GitHub)
-
-1. Delete the merge markers:
-   ```bash
-   rm -rf node_modules
-   git add .
-   git commit -m "Cleaned README and project structure"
-   git push
-
-2. (Optional) Add .gitignore file (for Vite + React):
-    node_modules
-dist
-.env
-.DS_Store
-
-3. Add a screenshot to your README:
-![Dashboard Preview](public/preview.png)
-
 LICENSE
 
 MIT License
